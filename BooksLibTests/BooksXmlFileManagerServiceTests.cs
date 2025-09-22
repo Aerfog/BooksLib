@@ -40,7 +40,7 @@ public class BooksXmlFileManagerServiceTests
     }
 
     [Test]
-    public void ReadBooksFromFile_WhenFileDoesNotExist_ShouldReturnEmptyList()
+    public void ReadBooksFromFile_WhenPathIsInvalid_ShouldReturnEmptyList()
     {
         var books = _fileService.ReadBooksFromFile(InvalidFilePath);
         Assert.That(books, Is.Empty);
